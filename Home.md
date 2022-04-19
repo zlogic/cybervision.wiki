@@ -1,4 +1,6 @@
-# Documentation home
+<img src="https://user-images.githubusercontent.com/815726/164094302-2b961f86-035d-42f9-822c-4d5a1662b5b0.svg" width="100"/>
+
+# Cybervision documentation
 
 This wiki will explain how the Cybervision works and how to use it.
 
@@ -16,6 +18,7 @@ Cybervision was only tested with images from a Scanning Electron Microscrope and
 
 * High contrast images with a lot of detail (corners);
 * Parallel projection;
+
   * Typical cameras have perspective projection - in addition to moving, objects also change their dimensions depending on the distance to the camera;
   * But if the distance to the object is large enough, perspective projection becomes parallel.
 
