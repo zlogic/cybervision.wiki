@@ -20,3 +20,17 @@ Cybervision was only tested with images from a Scanning Electron Microscrope and
   * But if the distance to the object is large enough, perspective projection becomes parallel.
 
 It is possible (although not tested) that Cybervision could work with [aerial photography](https://en.wikipedia.org/wiki/Aerial_photography).
+
+### Test images
+
+Some demo (test) source images can be dowloaded [from here](Testimages.zip).
+These images can be used as input data for Cybervision.
+
+Image filenames contain the angle and series:
+
+* 01+4.5 was collected with the tilt angle +4.5 degrees;
+* 01-4.6 was collected with the tilt angle -4.6 degrees.
+
+Some data is stored in the TIFF metadata: a more precise angle, scale and other details.
+
+Only images with a matching number can be matched (e.g. 01 cannot be matched with 02).
