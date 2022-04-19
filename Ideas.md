@@ -54,6 +54,13 @@ A [scale pyramid](https://en.wikipedia.org/wiki/Pyramid_(image_processing)) can 
 
 For example, a small-scale image can be used to limit search areas on larger images.
 
+## C improvements
+
+Use goto to [clean up memory](https://stackoverflow.com/questions/788903/valid-use-of-goto-for-error-management-in-c).
+C doesn't have exceptions or destructors, and goto can be used to keep all cleanup code at the end of a function.
+
+Also, the code quality could be improved by adding comments and restructuring.
+
 ## Other references
 
 Some of these projects can be used for reference:
