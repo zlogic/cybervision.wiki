@@ -8,11 +8,11 @@ When two images are taken from slightly different positions, the [parallax effec
 
 This process is called [photogrammetry](https://en.wikipedia.org/wiki/Photogrammetry), and Cybervision is a domain-specific photogrammetry tool.
 
-[How it works](HowItWorks.md) explains the steps executed to reconstruct an image.
+[How it works](HowItWorks) explains the steps executed to reconstruct an image.
 
-[How to set up a development environment](Development.md)
+[How to set up a development environment](Development)
 
-[Ideas for future improvement](Ideas.md)
+[Ideas for future improvement](Ideas)
 
 ## Domain model
 
