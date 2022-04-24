@@ -51,7 +51,7 @@ This "corridor" is only a few pixels wide, and matches the direction calculalate
 ## Step 5: Filtering peaks
 
 The previous step can generate some false positives.
-They can be detected and deleted by using statistical methods (these false positives look as "peaks").
+They can be detected and deleted by using statistical methods - these false positives look as "peaks" on a 3D plot. White/transparent pixels indicate there's no reliable data in that area:
 
 ![unfiltered surface](Explanation/03_unfiltered.png)
 
@@ -59,7 +59,7 @@ By using a method similar to [Quads](https://github.com/fogleman/Quads), the ima
 
 Then, all outliers in that blocks are deleted.
 
-After applying the peak filter, the surface will look like this (white/transparent pixels indicate there's no reliable data in that area):
+After applying the peak filter, the surface will look like this:
 
 ![filtered surface](Explanation/03_filtered.png)
 
