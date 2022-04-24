@@ -9,6 +9,12 @@ Use dual-side matching:
 * first, search for matches from image A to image B
 * then, search for matches from image B to image A
 
+## Reduce errors
+
+The current process works best if an image is primarily moved vertically (rotated around the X-axis).
+
+For images rotated primarily around the Y-axis, the process should detect this and automatically transpose the image.
+
 ## GPU acceleration
 
 Depending on the target platform, try to use Vulkan or Metal/MoltenVK on Apple systems.
