@@ -22,15 +22,19 @@ Feature points are matched by comparing each feature point on image A with every
 
 Only point matches that have a high correlation rate are kept.
 
+Here's an example with lines connecting all point matches from image A to image B:
+
+![point matches](Explanation/03_matches_unfiltered.png)
+
 ## Step 3: Calculate direction
 
-Using the [RANCAC](https://en.wikipedia.org/wiki/Random_sample_consensus) method, find the set of points that all move in the same direction.
+Using the [RANSAC](https://en.wikipedia.org/wiki/Random_sample_consensus) method, find the set of points that all move in the same direction.
 
 The previous step will give some false positives, which should be filtered out.
 
-Here's an example with lines connecting all filtered FAST points from image A to image B:
+Here's an example with lines connecting all filtered FAST points from image A to image B (note the difference with the image from Step 2):
 
-![point matches](Explanation/03_matches.png)
+![point matches](Explanation/03_matches_filtered.png)
 
 or the same matches, but drawing lines in the image coordinates:
 
