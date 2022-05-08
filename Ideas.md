@@ -9,11 +9,10 @@ Use dual-side matching:
 * first, search for matches from image A to image B
 * then, search for matches from image B to image A
 
-## Reduce errors
+## Peak filtering
 
-The current process works best if an image is primarily moved vertically (rotated around the X-axis).
-
-For images rotated primarily around the Y-axis, the process should detect this and automatically transpose the image.
+Instead of post-filtering points, filter points when searching for a best match during cross-correlation:
+if there's no clear "winner" for a match, drop this point entirely (e.g. this might be a repeating texture).
 
 ## GPU acceleration
 
@@ -26,6 +25,12 @@ Depending on the target platform, try to use Vulkan or Metal/MoltenVK on Apple s
 
 To use Metal 🤘, perhaps the `objc_msgSend()` call can be used to call Objective C code from C - that's how Apple's [C++ wrapper](https://developer.apple.com/metal/cpp/) works internally.
 
+### Vulkan
+
+To avoid downloading and installing the entire Vulkan SDK, it can be built [from source](https://github.com/humbletim/setup-vulkan-sdk).
+
+MoltenVK can be downloaded from Homebrew.
+
 ## 3D viewer
 
 * Export .obj files and use an [online viewer](https://3dviewer.net) or any other compatible viewer.
@@ -37,6 +42,11 @@ Look into existing viewers:
 * https://github.com/ikalevatykh/panda3d_viewer
 * imgui or wxwidgets with a 3D viewer widget
 * https://github.com/Rad-hi/3D-Rendering-Desktop-App
+
+### Acceleration
+
+Currently, the mesh contains too much detail (in some cases 500K points, even more triangles!), and rendering in realtime is impossible.
+Downscaling the mesh (e.g. interpolating points with a grid) would allow to view a rendered version of the mesh in a 3D viewer.
 
 ### UI elements
 
