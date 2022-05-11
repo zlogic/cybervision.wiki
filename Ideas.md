@@ -13,6 +13,7 @@ Use dual-side matching:
 
 Instead of post-filtering points, filter points when searching for a best match during cross-correlation:
 if there's no clear "winner" for a match, drop this point entirely (e.g. this might be a repeating texture).
+Keeping the "top 5" points should be enough to perform statistical validation.
 
 ## GPU acceleration
 
@@ -27,13 +28,16 @@ To use Metal 🤘, perhaps the `objc_msgSend()` call can be used to call Objecti
 
 ### Vulkan
 
-To avoid downloading and installing the entire Vulkan SDK, it can be built [from source](https://github.com/humbletim/setup-vulkan-sdk).
-
 MoltenVK can be downloaded from Homebrew.
+
+### Reference projects
+
+* https://github.com/Erkaman/vulkan_minimal_compute
+* https://www.duskborn.com/posts/a-simple-vulkan-compute-example/
 
 ## 3D viewer
 
-* Export .obj files and use an [online viewer](https://3dviewer.net) or any other compatible viewer.
+* Export .obj files and use an [online viewer](https://3dviewer.net), [three.js](https://threejs.org) or any other compatible viewer.
 
 Look into existing viewers:
 
@@ -74,6 +78,8 @@ For example, a small-scale image can be used to limit search areas on larger ima
 
 Use goto to [clean up memory](https://stackoverflow.com/questions/788903/valid-use-of-goto-for-error-management-in-c).
 C doesn't have exceptions or destructors, and goto can be used to keep all cleanup code at the end of a function.
+
+Set an error message when returning with an error (provide context through `__FILE__` and `__LINE__`).
 
 Also, the code quality could be improved by adding comments and restructuring.
 
