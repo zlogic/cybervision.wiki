@@ -30,6 +30,7 @@ To use Metal 🤘, perhaps the `objc_msgSend()` call can be used to call Objecti
 ## 3D viewer
 
 * Export .obj files and use an [online viewer](https://3dviewer.net), [three.js](https://threejs.org) or any other compatible viewer.
+* macOS can natively view obj files, with no extra tools required.
 
 Look into existing viewers:
 
