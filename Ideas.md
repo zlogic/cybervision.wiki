@@ -15,18 +15,6 @@ Instead of post-filtering points, filter points when searching for a best match 
 if there's no clear "winner" for a match, drop this point entirely (e.g. this might be a repeating texture).
 Keeping the "top 5" points should be enough to perform statistical validation.
 
-## GPU acceleration
-
-Depending on the target platform, use Vulkan or Metal/MoltenVK on Apple systems.
-
-To use Metal 🤘, perhaps the `objc_msgSend()` call can be used to call Objective C code from C - that's how Apple's [C++ wrapper](https://developer.apple.com/metal/cpp/) works internally.
-
-### Reference projects
-
-* https://github.com/Erkaman/vulkan_minimal_compute
-* https://www.duskborn.com/posts/a-simple-vulkan-compute-example/
-* https://github.com/baldand/py-metal-compute
-
 ## 3D viewer
 
 * Export .obj files and use an [online viewer](https://3dviewer.net), [three.js](https://threejs.org) or any other compatible viewer.
