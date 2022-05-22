@@ -43,12 +43,6 @@ Downscaling the mesh (e.g. interpolating points with a grid) would allow to view
 
 Allow one-command installation of Cybervision with its dependencies from PyPI.
 
-## Remove extra libraries
-
-Some libraries, like NumPy, SciPy or Matplotlib are only used for rapid prototyping and can be replaced with something more basic, for example:
-
-* [pyhull](https://github.com/materialsvirtuallab/pyhull) or [Qhull](http://www.qhull.org) to build the final surface
-
 ## Use a scale pyramid
 
 A [scale pyramid](https://en.wikipedia.org/wiki/Pyramid_(image_processing)) can be used to rapidly get a rough approximation on a small scale image, and prefill values for larger scales.
