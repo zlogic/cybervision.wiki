@@ -39,3 +39,20 @@ Image filenames contain the angle and series:
 Some data is stored in the TIFF metadata: a more precise angle, scale and other details.
 
 Only images with a matching number can be matched (e.g. 01 cannot be matched with 02).
+
+#### Examples
+
+Example 3D models can be downloaded from here:
+
+* 01 [download](Examples/01.zip) [view](https://3dviewer.net/#model=https://raw.githubusercontent.com/wiki/zlogic/cybervision/Examples/01.zip)
+* 02 [download](Examples/02.zip) [view](https://3dviewer.net/#model=https://raw.githubusercontent.com/wiki/zlogic/cybervision/Examples/02.zip)
+* 02a [download](Examples/02a.zip) [view](https://3dviewer.net/#model=https://raw.githubusercontent.com/wiki/zlogic/cybervision/Examples/02a.zip)
+* 03 [download](Examples/03.zip) [view](https://3dviewer.net/#model=https://raw.githubusercontent.com/wiki/zlogic/cybervision/Examples/03.zip)
+* 04 [download](Examples/04.zip) [view](https://3dviewer.net/#model=https://raw.githubusercontent.com/wiki/zlogic/cybervision/Examples/04.zip)
+* 06 [download](Examples/06.zip) [view](https://3dviewer.net/#model=https://raw.githubusercontent.com/wiki/zlogic/cybervision/Examples/06.zip)
+* 1 [download](Examples/1.zip) [view](https://3dviewer.net/#model=https://raw.githubusercontent.com/wiki/zlogic/cybervision/Examples/1.zip)
+* 2 [download](Examples/2.zip) [view](https://3dviewer.net/#model=https://raw.githubusercontent.com/wiki/zlogic/cybervision/Examples/2.zip)
+* 3 [download](Examples/3.zip) [view](https://3dviewer.net/#model=https://raw.githubusercontent.com/wiki/zlogic/cybervision/Examples/3.zip)
+
+macOS can view *.obj files natively, other platforms can use the [https://3dviewer.net](https://3dviewer.net) online 3D viewer.
+
