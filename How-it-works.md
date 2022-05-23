@@ -29,6 +29,7 @@ Here's an example with lines connecting all point matches from image A to image 
 ## Step 3: Calculate direction
 
 Using the [RANSAC](https://en.wikipedia.org/wiki/Random_sample_consensus) method, find the set of points that all move in the same direction.
+In some cases, there's no clear consensus set (or multiple different sets) - which might cause the algorithm to either fail, or produce garbage results.
 
 The previous step will give some false positives, which should be filtered out.
 
@@ -59,26 +60,23 @@ They can be detected and deleted by using statistical methods - these false posi
 
 ![unfiltered surface](Explanation/03_unfiltered.png)
 
-By using a method similar to [Quads](https://github.com/fogleman/Quads), the image is split into blocks - until the block has a low standard deviation.
+The peak filter is fairly simple:
 
-Then, all outliers in that blocks are deleted.
+1. Apply Gaussian blur to the 3D depth points map.
+2. Calculate the difference between the blurred image and the current depth value for each pixel.
+   If there's a significant difference between the blurred and regular images, this means that the pixel is an outlier and should be removed.
 
-After applying the peak filter, the surface will look like this:
+## Step 6: Triangulation
 
-![filtered surface](Explanation/03_filtered.png)
+Using the [qhull](http://www.qhull.org) library, convert points into a 3D mesh.
 
-## Step 6: Interpolation
+Finally, save the resulting mesh into a [Wavefront OBJ file](https://en.wikipedia.org/wiki/Wavefront_.obj_file).
 
-Using a linear interpolation method, any missing areas can be filled in using data from other pixels.
+Surface without applying the peak filter:
 
-![interpolated surface](Explanation/03_interpolated.png)
+![unfiltered mesh](Explanation/03_mesh_unfiltered.png)
 
-Here are a few illustrations how this surface looks like on a 3D plot:
+Surface after the peak filter is applied:
 
-![mesh 1](Explanation/03_mesh1.png)
+![filtered mesh](Explanation/03_mesh_filtered.png)
 
-![plot 1](Explanation/03_plot1.png)
-
-![mesh 2](Explanation/03_mesh2.png)
-
-![plot 2](Explanation/03_plot2.png)
