@@ -1,8 +1,10 @@
-<img src="https://user-images.githubusercontent.com/815726/164094302-2b961f86-035d-42f9-822c-4d5a1662b5b0.svg" width="100"/>
+<img src="Cybervision.svg" width="100"/>
 
 # Cybervision documentation
 
 This wiki will explain how the Cybervision works and how to use it.
+
+![reconstructed mesh](Explanation/03_mesh.png)
 
 When two images are taken from slightly different positions, the [parallax effect](https://en.wikipedia.org/wiki/Parallax) will cause objects to move a different distance - depending on ther position relative to the camera.
 

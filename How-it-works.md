@@ -50,33 +50,24 @@ for every pixel on image A, find a matching pixel on image B.
 
 This is done by using image cross-correlation for areas in image A and image B.
 
-To limit the seach and reduce the possibility of false positives, each pixel from image A is only searched in a narrow "corridor" in Image B.
-This "corridor" is only a few pixels wide, and matches the direction calculalated on the previous step.
+Cross-correlating all pixel between images A and B is prohibitively time-consuming.
+This would also lead to a lot if false positives, especially if the image contains repeating textures.
 
-## Step 5: Filtering peaks
+Cybervision uses a better approach to only cross-correlate each pixel from image A with a small area in image B - where a match is most likely to be found:
 
-The previous step can generate some false positives.
-They can be detected and deleted by using statistical methods - these false positives look as "peaks" on a 3D plot. White/transparent pixels indicate there's no reliable data in that area:
+* Each pixel from image A is only searched in a narrow "corridor" in Image B.
 
-![unfiltered surface](Explanation/03_unfiltered.png)
+  This "corridor" is only a few pixels wide, and matches the direction calculalated on the previous step.
+* A [scale pyramid](https://en.wikipedia.org/wiki/Pyramid_(image_processing)) is used to perform cross-correlation on a downscaled image first.
 
-The peak filter is fairly simple:
+  Then, on each larger scale the depth (distance) between neighboring pixels is used to approximate where a match is most likely to be found.
 
-1. Apply Gaussian blur to the 3D depth points map.
-2. Calculate the difference between the blurred image and the current depth value for each pixel.
-   If there's a significant difference between the blurred and regular images, this means that the pixel is an outlier and should be removed.
-
-## Step 6: Triangulation
+## Step 5: Triangulation
 
 Using the [qhull](http://www.qhull.org) library, convert points into a 3D mesh.
 
 Finally, save the resulting mesh into a [Wavefront OBJ file](https://en.wikipedia.org/wiki/Wavefront_.obj_file).
 
-Surface without applying the peak filter:
+The end result will look like this:
 
-![unfiltered mesh](Explanation/03_mesh_unfiltered.png)
-
-Surface after the peak filter is applied:
-
-![filtered mesh](Explanation/03_mesh_filtered.png)
-
+![reconstructed mesh](Explanation/03_mesh.png)

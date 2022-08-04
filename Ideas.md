@@ -9,21 +9,9 @@ Use dual-side matching:
 * first, search for matches from image A to image B
 * then, search for matches from image B to image A
 
-## Use a scale pyramid
-
-A [scale pyramid](https://en.wikipedia.org/wiki/Pyramid_(image_processing)) can be used to rapidly get a rough approximation on a small scale image, and prefill values for larger scales.
-
-For example, a small-scale image can be used to limit search areas on larger images.
-
-## Improve RANSAC performance
-
-Rewrite RANSAC from Python into C, use multithreading.
-
-Return early if the consensus looks good enough.
-
 ## Peak filtering
 
-Instead of post-filtering points, filter points when searching for a best match during cross-correlation:
+Filter points when searching for a best match during cross-correlation:
 if there's no clear "winner" for a match, drop this point entirely (e.g. this might be a repeating texture).
 Keeping the "top 5" points should be enough to perform statistical validation.
 
@@ -40,20 +28,11 @@ Look into existing viewers:
 * imgui or wxwidgets with a 3D viewer widget
 * https://github.com/Rad-hi/3D-Rendering-Desktop-App
 
-### Acceleration
-
-Currently, the mesh contains too much detail (in some cases 500K points, even more triangles!), and rendering in realtime is impossible.
-Downscaling the mesh (e.g. interpolating points with a grid) would allow to view a rendered version of the mesh in a 3D viewer.
-
 ### UI elements
 
 * Rotating/dragging with the mouse in the Qt version turned out to be unintuitive, perhaps a slider would be a better approach.
 * A 3D image looks interesting, but might not be truly useful. For example, a 2D heat map (z-buffer) could be easier to view and analyze.
 * Allow to adjust the scale and angles after reconstruction.
-
-## pip distribution
-
-Allow one-command installation of Cybervision with its dependencies from PyPI.
 
 ## C improvements
 
