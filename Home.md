@@ -2,7 +2,7 @@
 
 # Cybervision documentation
 
-This wiki will explain how the Cybervision works and how to use it.
+This wiki will explain how Cybervision works and how to use it.
 
 ![reconstructed mesh](Explanation/03_mesh.png)
 
@@ -11,8 +11,6 @@ When two images are taken from slightly different positions, the [parallax effec
 This process is called [photogrammetry](https://en.wikipedia.org/wiki/Photogrammetry), and Cybervision is a domain-specific photogrammetry tool.
 
 [How it works](How-it-works) explains the steps executed to reconstruct an image.
-
-[How to set up a development environment](Development)
 
 [Ideas for future improvement](Ideas)
 
