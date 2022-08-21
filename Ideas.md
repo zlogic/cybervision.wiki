@@ -9,12 +9,6 @@ Use dual-side matching:
 * first, search for matches from image A to image B
 * then, search for matches from image B to image A
 
-## Peak filtering
-
-Filter points when searching for a best match during cross-correlation:
-if there's no clear "winner" for a match, drop this point entirely (e.g. this might be a repeating texture).
-Keeping the "top 5" points should be enough to perform statistical validation.
-
 ## 3D viewer
 
 * Export .obj files and use an [online viewer](https://3dviewer.net), [three.js](https://threejs.org) or any other compatible viewer.
