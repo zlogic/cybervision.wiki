@@ -1,5 +1,10 @@
 # Sample showcase
 
+## Photos
+
+⚠️ Cybervision is not suitable for processing photos.
+The [photos showcase](Sample-showcase-photos) provides the *best* examples, most likely your results will look even less suitable.
+
 ## SEM images
 
 Cybervision is built for handling images from a Scanning Electron Microscope.
