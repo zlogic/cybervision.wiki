@@ -13,6 +13,10 @@ Use dual-side matching:
 
 Provide color information (same as PNG).
 
+## Performance improvements
+
+Backport GPU improvements to the CPU version.
+
 ## Interpolation
 
 Instead of building a Delaunay triangulation with qhull and converting it into a mesh, use
