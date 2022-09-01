@@ -62,12 +62,18 @@ Cybervision uses a better approach to only cross-correlate each pixel from image
 
   Then, on each larger scale the depth (distance) between neighboring pixels is used to approximate where a match is most likely to be found.
 
+After the cross-correlation process completes, the resulting surface will look like this (no reliable correlation could be found in the blank areas):
+
+![reconstructed mesh](Explanation/03_not_interpolated.png)
+
 ## Step 5: Triangulation
 
 Using the [qhull](http://www.qhull.org) library, convert points into a 3D mesh.
 
-Finally, save the resulting mesh into a [Wavefront OBJ file](https://en.wikipedia.org/wiki/Wavefront_.obj_file).
+At this moment, the surface can be saved as a [Wavefront OBJ file](https://en.wikipedia.org/wiki/Wavefront_.obj_file), or interpolated to get a depth map image.
 
 The end result will look like this:
+
+![interpolated surface](Examples/03.png)
 
 ![reconstructed mesh](Explanation/03_mesh.png)
