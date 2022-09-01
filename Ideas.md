@@ -13,17 +13,6 @@ Use dual-side matching:
 
 Provide color information (same as PNG).
 
-## Performance improvements
-
-Backport GPU improvements to the CPU version.
-
-## Interpolation
-
-Instead of building a Delaunay triangulation with qhull and converting it into a mesh, use
-[grid interpolation](https://en.wikipedia.org/wiki/Multivariate_interpolation#Irregular_grid_(scattered_data))
-such as [IDW](https://en.wikipedia.org/wiki/Inverse_distance_weighting).
-Effectively, this will create a grid instead of using polygons.
-
 ## 3D viewer
 
 * Export .obj files and use an [online viewer](https://3dviewer.net), [three.js](https://threejs.org) or any other compatible viewer.
