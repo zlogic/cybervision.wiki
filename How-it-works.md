@@ -28,7 +28,7 @@ Here's an example with lines connecting all point matches from image A to image 
 
 ## Step 3: Calculate direction
 
-Using the [RANSAC](https://en.wikipedia.org/wiki/Random_sample_consensus) method, find the set of points that all move in the same direction.
+Using the [RANSAC](https://en.wikipedia.org/wiki/Random_sample_consensus) method, find the set of points that all match the same [Fundamental matrix](https://en.wikipedia.org/wiki/Fundamental_matrix_(computer_vision)).
 In some cases, there's no clear consensus set (or multiple different sets) - which might cause the algorithm to either fail, or produce garbage results.
 
 The previous step will give some false positives, which should be filtered out.
@@ -41,11 +41,11 @@ or the same matches, but drawing lines in the image coordinates:
 
 ![point matches](Explanation/03_matches_composite.png)
 
-The rotation direction/angle will significantly on the next step, improving both performance and reliability of the reconstruction process.
+The fundamental matrix significantly affects the next step, improving both performance and reliability of the reconstruction process.
 
 ## Step 4: Cross-correlation
 
-Now that the rotation direction has been established, it's time to start the most time-consuming process:
+Now that the fundamental matrix has been established, it's time to start the most time-consuming process:
 for every pixel on image A, find a matching pixel on image B.
 
 This is done by using image cross-correlation for areas in image A and image B.
@@ -55,9 +55,9 @@ This would also lead to a lot if false positives, especially if the image contai
 
 Cybervision uses a better approach to only cross-correlate each pixel from image A with a small area in image B - where a match is most likely to be found:
 
-* Each pixel from image A is only searched in a narrow "corridor" in Image B.
+* Each pixel from image A is only searched in a narrow "corridor" in Image B (called an [epipolar line](https://en.wikipedia.org/wiki/Epipolar_geometry#Epipolar_line) - a "corridor" is a epipolar line that's a few pixels wide).
 
-  This "corridor" is only a few pixels wide, and matches the direction calculalated on the previous step.
+  This "corridor" matches the direction calculalated on the previous step (determined by a point's epipolar line).
 * A [scale pyramid](https://en.wikipedia.org/wiki/Pyramid_(image_processing)) is used to perform cross-correlation on a downscaled image first.
 
   Then, on each larger scale the depth (distance) between neighboring pixels is used to approximate where a match is most likely to be found.

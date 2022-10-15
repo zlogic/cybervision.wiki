@@ -20,7 +20,7 @@ This process is called [photogrammetry](https://en.wikipedia.org/wiki/Photogramm
 
 Cybervision was only tested with images from a Scanning Electron Microscrope and requires the following:
 
-* High contrast images with a lot of detail (corners);
+* High contrast images with a lot of detail (corners) and a non-repetitive texture;
 * Parallel projection;
 
   * Typical cameras have perspective projection - in addition to moving, objects also change their dimensions depending on the distance to the camera;
