@@ -2,11 +2,14 @@
 
 ## Photos
 
-Recontructing photos is possible, but has some caveats:
-* Any uniform spaces (e.g. sky, flat uniform surfaces) do not provide enought details to match images.
+Recontructing photos is possible, but requires some additional effort:
+* Minimize the number of uniform areas (e.g. sky, flat uniform surfaces), as they do not provide enought details to match images
 * Water and foliage are constantly changing, making it impossible to match images.
 * Any moving objects will cause distortions.
-* Correlation doesn't work well with lens distortion, or distortion that usually happens in photos.
+* Use the perspective mode projection.
+* Distortion such as roll rotation, scaling (resizing) is tolerated, but only by a small amount:
+  * Try to move the camera in a parallel motion, or if not possible use yaw/pitch rotation.
+  * Keep the camera at a distance from the object.
 * Image noise can result giant "peaks" or "spikes", needs to be cleaned up manually.
 * Without texture data, images are a lot more difficult to cross-correlate.
 * EXIF metadata or a manually provided focus length is required for reconstruction to work correctly.
