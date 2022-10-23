@@ -22,6 +22,12 @@ A few items to consider:
 * Since there's a bit of randomness in detection of images' relative position, there's a chance that the end result will look too distorted or incorrect.
   Re-running with the same paramaters can help in some cases.
 
+⚠️ Self-calibration (estimating the fundamental matrix) is the most time-consuming process, especially if there are too many invalid point matches.
+Since RANSAC method is selecting random points, sometimes the process can fail or produce invalid results.
+Retrying to reconstruct the same image can sometimes help.
+
+Cybervision uses the simplest method to implement, and applying a method such as the Levenberg-Marquardt algorithm would provide better results.
+
 ### Example results
 
 A few example meshes:

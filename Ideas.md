@@ -11,7 +11,7 @@ Use dual-side matching:
 
 ## 3D output
 
-Provide color information (same as PNG).
+Provide color information (same as PNG) and texture coordinates in the mesh details.
 
 ## 3D viewer
 
@@ -25,6 +25,7 @@ Look into existing viewers:
 * https://github.com/ikalevatykh/panda3d_viewer
 * imgui or wxwidgets with a 3D viewer widget
 * https://github.com/Rad-hi/3D-Rendering-Desktop-App
+* https://marketplace.visualstudio.com/items?itemName=obarads.vscode-pc-viewer
 
 ### UI elements
 
@@ -40,6 +41,12 @@ C doesn't have exceptions or destructors, and goto can be used to keep all clean
 Set an error message when returning with an error (provide context through `__FILE__` and `__LINE__`).
 
 Also, the code quality could be improved by adding comments and restructuring.
+
+## Reconstruction improvements
+
+Improve support for perspective projection (photos):
+
+Refine triangulation and fundamental matrix estimation by using the Levenberg-Marquardt algorithm.
 
 ## Other references
 
