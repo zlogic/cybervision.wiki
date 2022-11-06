@@ -44,9 +44,9 @@ Also, the code quality could be improved by adding comments and restructuring.
 
 ## Reconstruction improvements
 
-Improve support for perspective projection (photos):
+Try an alternative point cloud --> surface reconstruction, such as the Poisson method.
 
-Refine triangulation and fundamental matrix estimation by using the Levenberg-Marquardt algorithm.
+Switch from CLAPACK to LAPACKE - since it appears to be more faster and better maintained.
 
 ## Other references
 
