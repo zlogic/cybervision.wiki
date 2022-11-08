@@ -40,13 +40,15 @@ C doesn't have exceptions or destructors, and goto can be used to keep all clean
 
 Set an error message when returning with an error (provide context through `__FILE__` and `__LINE__`).
 
+Use the `restrict` keyword to hint the compiler that vectorization is possible.
+
 Also, the code quality could be improved by adding comments and restructuring.
 
 ## Reconstruction improvements
 
 Try an alternative point cloud --> surface reconstruction, such as the Poisson method.
 
-Switch from CLAPACK to LAPACKE - since it appears to be more faster and better maintained.
+Switch from CLAPACK to LAPACKE - since it appears to be faster and better maintained.
 
 ## Other references
 
