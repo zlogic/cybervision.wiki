@@ -33,25 +33,19 @@ Look into existing viewers:
 * A 3D image looks interesting, but might not be truly useful. For example, a 2D heat map (z-buffer) could be easier to view and analyze.
 * Allow to adjust the scale and angles after reconstruction.
 
-## C improvements
-
-Use goto to [clean up memory](https://stackoverflow.com/questions/788903/valid-use-of-goto-for-error-management-in-c).
-C doesn't have exceptions or destructors, and goto can be used to keep all cleanup code at the end of a function.
-
-Set an error message when returning with an error (provide context through `__FILE__` and `__LINE__`).
-
-Use the `restrict` keyword to hint the compiler that vectorization is possible.
-
-Also, the code quality could be improved by adding comments and restructuring.
-
 ## Reconstruction improvements
 
 Try an alternative point cloud --> surface reconstruction, such as the Poisson method.
 
-Switch from CLAPACK to LAPACKE - since it appears to be faster and better maintained.
+Try one more attempt at filtering peaks/noise - perhaps averaging minumims/maximums in a triangle/polygon. 
 
-## Other references
+## Other 
+
+Collect benchmark results to compare CPU/GPU performance between different systems.
+
+# External references
 
 Some of these projects can be used for reference:
 
 * [Open3D](http://www.open3d.org) - a set of 3D visialisation tools
+* [Vulkan hardware database](https://vulkan.gpuinfo.org) - an excellent source of knowledge about GPU capabilities and features
