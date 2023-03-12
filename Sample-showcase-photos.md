@@ -26,6 +26,8 @@ A few items to consider:
 Since RANSAC method is selecting random points, sometimes the process can fail or produce invalid results.
 Retrying to reconstruct the same image can sometimes help.
 
+The best way to achieve good results is to center on one object/point, then move left or right keeping the object centered.
+
 Cybervision uses the simplest method to implement, and applying a method such as the Levenberg-Marquardt algorithm would provide better results.
 
 ### Example results
