@@ -35,9 +35,15 @@ Look into existing viewers:
 
 ## Reconstruction improvements
 
+For color images, use color information instead of converting image to grayscale.
+
 Try an alternative point cloud --> surface reconstruction, such as the Poisson method.
 
-Try one more attempt at filtering peaks/noise - perhaps averaging minumims/maximums in a triangle/polygon. 
+Try one more attempt at filtering peaks/noise - perhaps averaging minumims/maximums in a triangle/polygon. Another solution could be to ensure that points are in the same order in both images.
+
+Extract depth scale and focal distance from EXIF data.
+
+Reconstruct more than one image (structure from motion).
 
 ## Other 
 
