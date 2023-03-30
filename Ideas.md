@@ -37,9 +37,9 @@ Look into existing viewers:
 
 For color images, use color information instead of converting image to grayscale.
 
-Try an alternative point cloud --> surface reconstruction, such as the Poisson method.
+To make filter more robust, find top N matches for every point, and only keep the match that can be cross-correlated across both images (select candidate match that correlates between both images).
 
-Try one more attempt at filtering peaks/noise - perhaps averaging minumims/maximums in a triangle/polygon. Another solution could be to ensure that points are in the same order in both images.
+Try an alternative point cloud --> surface reconstruction, such as the Poisson method.
 
 Extract depth scale and focal distance from EXIF data.
 
@@ -48,6 +48,8 @@ Reconstruct more than one image (structure from motion).
 ## Other 
 
 Collect benchmark results to compare CPU/GPU performance between different systems.
+
+Replace wgpu with lower-level libraries - ash and metal; could improve performance on macOS.
 
 # External references
 
