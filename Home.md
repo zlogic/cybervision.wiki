@@ -6,6 +6,8 @@ This wiki will explain how Cybervision works and how to use it.
 
 ![reconstructed mesh](Explanation/03_mesh.png)
 
+![reconstructed photo](Examples/Photos/photo4-small.jpg)
+
 When two images are taken from slightly different positions, the [parallax effect](https://en.wikipedia.org/wiki/Parallax) will cause objects to move a different distance - depending on ther position relative to the camera.
 
 This process is called [photogrammetry](https://en.wikipedia.org/wiki/Photogrammetry), and Cybervision is a domain-specific photogrammetry tool.
