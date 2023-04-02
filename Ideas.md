@@ -45,6 +45,10 @@ Extract depth scale and focal distance from EXIF data.
 
 Reconstruct more than one image (structure from motion).
 
+Make it easier to view perspective projection images:
+* Filter "starburst" noise
+* Adjust coordinates so that the surface is easier to view in a mesh editor
+
 ## Other 
 
 Collect benchmark results to compare CPU/GPU performance between different systems.
