@@ -16,11 +16,14 @@ This image illustrates points detected by FAST (highlighted with red):
 
 ![fast points](Explanation/03_fast.png)
 
+For every FAST point, an [ORB descriptor](https://en.wikipedia.org/wiki/Oriented_FAST_and_rotated_BRIEF) is created.
+An ORB descriptor is based on the image details around a FAST point and can be easily compared with another ORB descriptor.
+
 ## Step 2: Match feature points
 
-Feature points are matched by comparing each feature point on image A with every feature point on image B.
+Feature points are matched by comparing each feature point's ORB descriptor on image A with every feature point's ORB descriptor on image B.
 
-Only point matches that have a high correlation rate are kept.
+Only point matches that are close enough are kept.
 
 Here's an example with lines connecting all point matches from image A to image B:
 
@@ -42,6 +45,8 @@ or the same matches, but drawing lines in the image coordinates:
 ![point matches](Explanation/03_matches_composite.png)
 
 The fundamental matrix significantly affects the next step, improving both performance and reliability of the reconstruction process.
+
+In perspective images, the fundamental matrix is further processed to minimize projection error.
 
 ## Step 4: Cross-correlation
 
@@ -68,9 +73,28 @@ After the cross-correlation process completes, the resulting surface will look l
 
 ## Step 5: Triangulation
 
+For parallel projection, the distance a point moves between images (strength of the parallax effect) determines the point's depth coordinate.
+
+For perspective (photo) projection, the process is a bit more complex:
+
+1. Determine relative positions of the cameras:
+   * Using the fundamental matrix for the first two images;
+   * Using existing points for additional images
+2. Build "tracks" - paths for points that appear on multiple images.
+3. Run an algorithm that determines a point's position in 3D space from all its projections
+4. Finally, run a [bundle adjustment](https://en.wikipedia.org/wiki/Bundle_adjustment) refinement process to minimize reprojection error.
+
+## Step 6: Save a 3D mesh
+
+If interpolation is enabled, a [2D Delaunay triangulation](https://en.wikipedia.org/wiki/Delaunay_triangulation) is done for every projection.
+
+Then, the 2D projection is converted into 3D by using adding a depth coordinate.
+
+Finally, delete any mesh triangles that obstruct visible points.
+
 Using the [qhull](http://www.qhull.org) library, convert points into a 3D mesh.
 
-At this moment, the surface can be saved as a [Wavefront OBJ file](https://en.wikipedia.org/wiki/Wavefront_.obj_file), or interpolated to get a depth map image.
+At this moment, the surface can be saved as a [Wavefront OBJ file](https://en.wikipedia.org/wiki/Wavefront_.obj_file), binary [Stanford Triangle Format](https://en.wikipedia.org/wiki/PLY_(file_format)) file or interpolated to get a depth map image.
 
 The end result will look like this:
 

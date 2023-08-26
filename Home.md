@@ -6,7 +6,7 @@ This wiki will explain how Cybervision works and how to use it.
 
 ![reconstructed mesh](Explanation/03_mesh.png)
 
-![reconstructed photo](Examples/Photos/photo4-small.jpg)
+![reconstructed photo](Examples/Photos/photo6.mov)
 
 When two images are taken from slightly different positions, the [parallax effect](https://en.wikipedia.org/wiki/Parallax) will cause objects to move a different distance - depending on ther position relative to the camera.
 
@@ -20,7 +20,7 @@ This process is called [photogrammetry](https://en.wikipedia.org/wiki/Photogramm
 
 ## Domain model
 
-Cybervision was only tested with images from a Scanning Electron Microscrope and requires the following:
+Cybervision was originally built to process images from a Scanning Electron Microscrope and requires the following:
 
 * High contrast images with a lot of detail (corners) and a non-repetitive texture;
 * Parallel projection;
@@ -29,6 +29,11 @@ Cybervision was only tested with images from a Scanning Electron Microscrope and
   * But if the distance to the object is large enough, perspective projection becomes parallel.
 
 It is possible (although not tested) that Cybervision could work with [aerial photography](https://en.wikipedia.org/wiki/Aerial_photography).
+
+In the latest release, Cybervision can also process photos taken with a regular camera (e.g. iPhone 11).
+To use this feature, make sure to switch projection to `perspective`.
+
+[Structure from motion](https://en.wikipedia.org/wiki/Structure_from_motion) (reconstruction of an object from multiple photos) is experimental, and results are not great.
 
 ### Test images
 

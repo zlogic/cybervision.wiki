@@ -2,7 +2,7 @@
 
 Some ideas for future improvement, which may or may not be implemented in the future.
 
-## Matching FAST corners
+## Matching ORB features
 
 Use dual-side matching:
 
@@ -17,6 +17,7 @@ Provide color information (same as PNG) and texture coordinates in the mesh deta
 
 * Export .obj files and use an [online viewer](https://3dviewer.net), [three.js](https://threejs.org) or any other compatible viewer.
 * macOS can natively view obj files, with no extra tools required.
+* [Open3D](http://www.open3d.org) runs on most platforms.
 
 Look into existing viewers:
 
@@ -41,13 +42,11 @@ To make filter more robust, find top N matches for every point, and only keep th
 
 Try an alternative point cloud --> surface reconstruction, such as the Poisson method.
 
-Extract depth scale and focal distance from EXIF data.
+Improve accuracy of reconstruction from more than two images (structure from motion).
 
-Reconstruct more than one image (structure from motion).
+Self calibraton of camera parameters.
 
-Make it easier to view perspective projection images:
-* Filter "starburst" noise
-* Adjust coordinates so that the surface is easier to view in a mesh editor
+Find a way to filter out noise, or improve data density.
 
 ## Other 
 
