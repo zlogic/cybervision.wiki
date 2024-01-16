@@ -2,17 +2,6 @@
 
 Some ideas for future improvement, which may or may not be implemented in the future.
 
-## Matching ORB features
-
-Use dual-side matching:
-
-* first, search for matches from image A to image B
-* then, search for matches from image B to image A
-
-## 3D output
-
-Provide color information (same as PNG) and texture coordinates in the mesh details.
-
 ## 3D viewer
 
 * Export .obj files and use an [online viewer](https://3dviewer.net), [three.js](https://threejs.org) or any other compatible viewer.

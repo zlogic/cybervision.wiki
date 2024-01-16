@@ -77,10 +77,10 @@ For parallel projection, the distance a point moves between images (strength of 
 
 For perspective (photo) projection, the process is a bit more complex:
 
+1. Build "tracks" - paths for points that appear on multiple images.
 1. Determine relative positions of the cameras:
-   * Using the fundamental matrix for the first two images;
-   * Using existing points for additional images
-2. Build "tracks" - paths for points that appear on multiple images.
+   * Using the fundamental matrix for the "initial pair" of images - images that have the highest number of matches;
+   * Then, continue adding images by choosing an image that has the highest number of triangulated 3D points
 3. Run an algorithm that determines a point's position in 3D space from all its projections
 4. Finally, run a [bundle adjustment](https://en.wikipedia.org/wiki/Bundle_adjustment) refinement process to minimize reprojection error.
 
