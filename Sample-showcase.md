@@ -37,16 +37,12 @@ Other platforms can use the [https://3dviewer.net](https://3dviewer.net) online 
 
 #### Example 01
 
-Generated with a -5x depth scale.
-
 ![Example 01 preview](Examples/01.png)
 
 [Download](Examples/01.zip)
 [3D preview](https://3dviewer.net/#model=https://raw.githubusercontent.com/wiki/zlogic/cybervision/Examples/01.zip)
 
 #### Example 02
-
-Generated with a -5x depth scale.
 
 ![Example 02 preview](Examples/02.png)
 
@@ -55,16 +51,12 @@ Generated with a -5x depth scale.
 
 #### Example 02a
 
-Generated with a -5x depth scale.
-
 ![Example 02a preview](Examples/02a.png)
 
 [Download](Examples/02a.zip)
 [3D preview](https://3dviewer.net/#model=https://raw.githubusercontent.com/wiki/zlogic/cybervision/Examples/02a.zip)
 
 #### Example 03
-
-Generated with a -5x depth scale.
 
 ![Example 03 preview](Examples/03.png)
 
@@ -73,16 +65,12 @@ Generated with a -5x depth scale.
 
 #### Example 04
 
-Generated with a -5x depth scale.
-
 ![Example 04 preview](Examples/04.png)
 
 [Download](Examples/04.zip)
 [3D preview](https://3dviewer.net/#model=https://raw.githubusercontent.com/wiki/zlogic/cybervision/Examples/04.zip)
 
 #### Example 05
-
-Generated with a -5x depth scale.
 
 ![Example 05 preview](Examples/05.png)
 
@@ -91,16 +79,12 @@ Generated with a -5x depth scale.
 
 #### Example 06
 
-Generated with a -5x depth scale.
-
 ![Example 06 preview](Examples/06.png)
 
 [Download](Examples/06.zip)
 [3D preview](https://3dviewer.net/#model=https://raw.githubusercontent.com/wiki/zlogic/cybervision/Examples/06.zip)
 
 #### Example 1
-
-Generated with a 1x depth scale.
 
 ![Example 1 preview](Examples/1.png)
 
@@ -109,16 +93,12 @@ Generated with a 1x depth scale.
 
 #### Example 2
 
-Generated with a 1x depth scale.
-
 ![Example 2 preview](Examples/2.png)
 
 [Download](Examples/2.zip)
 [3D preview](https://3dviewer.net/#model=https://raw.githubusercontent.com/wiki/zlogic/cybervision/Examples/2.zip)
 
 #### Example 3
-
-Generated with a 1x depth scale.
 
 ![Example 3 preview](Examples/3.png)
 
