@@ -73,7 +73,8 @@ After the cross-correlation process completes, the resulting surface will look l
 
 ## Step 5: Triangulation
 
-For parallel projection, the distance a point moves between images (strength of the parallax effect) determines the point's depth coordinate.
+For parallel projection, the distance and depth a point moves between images (strength of the parallax effect) determines the point's depth coordinate.
+If the source images contain data about the image's relative rotation angle, this will be used to establish a real depth scale - which would be otherwise impossible with just two images.
 
 For perspective (photo) projection, the process is a bit more complex:
 
@@ -92,7 +93,7 @@ Then, the 2D projection is converted into 3D by using adding a depth coordinate.
 
 Finally, delete any mesh triangles that obstruct visible points.
 
-Using the [qhull](http://www.qhull.org) library, convert points into a 3D mesh.
+Using the [spade](https://github.com/Stoeoef/spade) library, convert points into a 3D mesh.
 
 At this moment, the surface can be saved as a [Wavefront OBJ file](https://en.wikipedia.org/wiki/Wavefront_.obj_file), binary [Stanford Triangle Format](https://en.wikipedia.org/wiki/PLY_(file_format)) file or interpolated to get a depth map image.
 
